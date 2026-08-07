@@ -16,4 +16,4 @@ APIs are typically categorized by access level and intended use:
 * **Composite APIs** combine multiple data sources or services into a single request, useful for dashboards and mobile apps that require aggregated information
 
 ### Example
-![How APIs Work](https://github.com/mcerdasp/asymmetrical-guide/blob/main/Image01.jpg)
+![How APIs Work](https://github.com/mcerdasp/asymmetrical-guide/blob/main/filters_quality(80).png)
