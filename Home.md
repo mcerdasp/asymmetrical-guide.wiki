@@ -1,16 +1,19 @@
 # Assymetrycal Guide (Heading 1)
 
-## Chapter 1 (Heading 2)
+## Chapter 1: Headings
 
-### Subchapter 1 (Heading 3)
+This is how headings will look. Above this line are 1 and 2, and below are 3, 4, 5... have a blast adding the pound numbers before to keep adding heading sub-levels.
 
-#### And so on and so forth. (Heading 4)
+### Heading 3: Subchapter 1
 
-##### Even more?
+#### Heading 4: And so on and so forth. (Heading 4)
 
-###### Yes!
+##### Heading 5: Even more?
 
-## So, were doing a table.
+###### Heading 5: Yes!
+
+
+## Chapter 2: So, you want to create a table.
 
 Here's how it goes:
 
@@ -18,7 +21,7 @@ Here's how it goes:
 --- | --- | ---
 | Text for this Column | For Column 2 | And for Column 3 |
 
-Note that the three dashes and the pipes are a must.
+Note that the three dashes and the pipes are a **must**.
 
 We can also use Stanchev's example for tables, when using longer lines of text:
 
