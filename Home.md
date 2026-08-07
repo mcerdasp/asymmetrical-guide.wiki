@@ -31,3 +31,8 @@ We can also use Stanchev's example for tables, when using longer lines of text:
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
+_Pretty straightforward, innit?_
+
+
+## Chapter 3: We are now adding a cool document.
+
