@@ -42,3 +42,5 @@ _Pretty straightforward, innit?_
 ## Chapter 3: Here come the images
 
 ![This is the alt text for each image](https://github.com/mcerdasp/asymmetrical-guide/blob/main/Image01.jpg)
+
+_Cool stuff, innit?_
