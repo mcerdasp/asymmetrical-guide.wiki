@@ -34,12 +34,15 @@ We can also use Stanchev's example for tables, when using longer lines of text:
 _Pretty straightforward, innit?_
 
 
-## Chapter 3: We are now adding a cool document.
+## Chapter 3: We are now adding links.
 * [This is a TEXT Document](https://github.com/mcerdasp/asymmetrical-guide/blob/main/Sample%20TEXTdocument.txt)
 
 * [This is a WORD Document](https://github.com/mcerdasp/asymmetrical-guide/blob/main/Sample%20document.docx)
+* [Google Support email address:](mailto:support@google.com)
 
-## Chapter 3: Here come the images
+**Note that there must be NO SPACES between the brackets and the parenthesis for the formatting to work - avoiding naked URLs**
+
+## Chapter 4: Adding images
 
 ![This is the alt text for each image](https://github.com/mcerdasp/asymmetrical-guide/blob/main/Image01.jpg)
 
