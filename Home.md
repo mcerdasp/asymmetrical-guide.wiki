@@ -35,6 +35,7 @@ _Pretty straightforward, innit?_
 
 
 ## Chapter 3: We are now adding a cool document.
-[* This is a TEXT Document](https://github.com/mcerdasp/asymmetrical-guide/blob/main/Sample%20TEXTdocument.txt)
-[* This is a WORD Document] (https://github.com/mcerdasp/asymmetrical-guide/blob/main/Sample%20document.docx)
+* [This is a TEXT Document](https://github.com/mcerdasp/asymmetrical-guide/blob/main/Sample%20TEXTdocument.txt)
+
+* [This is a WORD Document](https://github.com/mcerdasp/asymmetrical-guide/blob/main/Sample%20document.docx)
 
