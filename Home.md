@@ -1,6 +1,14 @@
-# Assymetrycal Guide (Heading 1)
+# This is my cool practice page
+![This is the alt text for each image](https://github.com/mcerdasp/asymmetrical-guide/blob/main/Image01.jpg)
 
-## Chapter 1: Headings
+# Table of Contents
+### [Headings](#1-headings)
+### [Tables](#2-so-you-want-to-create-a-table)
+### [Links](#3-we-are-now-adding-links)
+### [Images](#4-adding-images)
+### [Headings](#1-headings)
+
+## 1: Headings
 
 This is how headings will look. Above this line are 1 and 2, and below are 3, 4, 5... have a blast adding the pound numbers before to keep adding heading sub-levels.
 
@@ -13,7 +21,7 @@ This is how headings will look. Above this line are 1 and 2, and below are 3, 4,
 ###### Heading 5: Yes!
 
 
-## Chapter 2: So, you want to create a table.
+## 2: So, you want to create a table.
 
 Here's how it goes:
 
@@ -34,7 +42,7 @@ We can also use Stanchev's example for tables, when using longer lines of text:
 _Pretty straightforward, innit?_
 
 
-## Chapter 3: We are now adding links.
+## 3: We are now adding links.
 * [This is a TEXT Document](https://github.com/mcerdasp/asymmetrical-guide/blob/main/Sample%20TEXTdocument.txt)
 
 * [This is a WORD Document](https://github.com/mcerdasp/asymmetrical-guide/blob/main/Sample%20document.docx)
@@ -42,7 +50,7 @@ _Pretty straightforward, innit?_
 
 **Note that there must be NO SPACES between the brackets and the parenthesis for the formatting to work - avoiding naked URLs**
 
-## Chapter 4: Adding images
+## 4: Adding images
 
 ![This is the alt text for each image](https://github.com/mcerdasp/asymmetrical-guide/blob/main/Image01.jpg)
 
