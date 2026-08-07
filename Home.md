@@ -39,3 +39,5 @@ _Pretty straightforward, innit?_
 
 * [This is a WORD Document](https://github.com/mcerdasp/asymmetrical-guide/blob/main/Sample%20document.docx)
 
+## Chapter 3: Here come the images
+
